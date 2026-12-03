@@ -1,0 +1,1236 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183f39">
+<meta name="description" content="Wie wird aus einer Elektronenverteilung eine Zahl? Erarbeite die Regeln zur Bestimmung von Oxidationszahlen.">
+<title>Oxidationszahlen · Chemie 10 NTG</title>
+<style>
+:root{color-scheme:light;--ink:#183832;--muted:#49615b;--teal:#17584e;--line:#cbd9d1;--paper:#fff;--ground:#eff3ef;--cream:#fff6e4;font-family:"Atkinson Hyperlegible Next","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--ground);line-height:1.42}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+button,summary,select{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none}
+button:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid #aa570e;outline-offset:3px}
+[hidden]{display:none!important}
+.mast,.wrap{max-width:1320px;margin:auto;padding-inline:clamp(12px,2.4vw,36px)}
+.pageHeader{background:#183f39;color:#fff}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:clamp(16px,3vw,48px);padding-block:7px}
+.identity{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.mark{border:1px solid #698c7d;border-radius:12px;display:grid;place-items:center;width:45px;height:45px;color:#c3e6ba;font:italic 1.8rem Georgia,serif}
+.course{color:#d5e8dc;font-size:.79rem;letter-spacing:.065em;font-weight:650}
+h1{font:500 clamp(1.55rem,2.7vw,2.25rem)/1.07 Georgia,serif;letter-spacing:-.03em}
+#topGlasbert{flex:1 1 540px;min-width:0;max-width:720px}
+.wrap{padding-block:clamp(8px,1.3vh,16px)}
+.work{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.workHead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(12px,1.8vw,25px)}
+.kicker{margin:0 0 2px;color:#476654;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+h2{font:500 clamp(1.38rem,2.5vw,2rem)/1.15 Georgia,serif;letter-spacing:-.025em;scroll-margin-top:12px}
+.rail{position:relative;flex-shrink:0;z-index:5}
+.rail summary{display:grid;align-content:center;grid-template-columns:1fr 10px;column-gap:13px;min-height:44px;padding:3px 12px;border:1px solid #b6cabd;border-radius:9px;list-style:none;background:#f1f6f1;line-height:1.16;font-weight:650}
+.rail summary::-webkit-details-marker{display:none}
+.rail summary::after{content:"";grid-column:2;grid-row:1/3;align-self:center;width:7px;height:7px;border:solid #426851;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.rail[open] summary::after{transform:rotate(225deg)}
+#bookProgress{grid-column:1;font-size:.76rem;font-weight:450;color:#506558}
+.rail nav{position:absolute;top:calc(100% + 5px);right:0;width:min(510px,calc(100vw - 42px));max-height:65dvh;overflow-y:auto;overscroll-behavior:contain;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:9px;background:#f7faf6;border:1px solid #acc3b4;border-radius:11px;box-shadow:0 10px 24px #18382c24}
+.navGroup{grid-column:1/-1;color:#405e52;font-size:.76rem;font-weight:650;margin:5px 7px 0}
+.navStep{min-height:44px;text-align:left;display:flex;align-items:center;gap:9px;border:1px solid transparent;border-radius:7px;padding:4px 7px;font-size:.92rem;line-height:1.16}
+.navStep:hover{background:#e5eee7}
+.navStep[aria-current="step"]{background:#e0ede2;border-color:#a1bba8;color:#194934;font-weight:700}
+.navCode{display:inline-grid;place-items:center;min-width:1.6rem;height:1.6rem;border-radius:6px;background:#d9e7dc;font-size:.8rem;color:#31534a}
+.navStep[aria-current="step"] .navCode{background:#23594a;color:#fff}
+.navStep .doneTick{margin-left:auto;color:#236445;font-weight:700}
+.workTools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:4px clamp(12px,1.8vw,25px);background:#f4f7f3;border-block:1px solid #dce5dc}
+.modeTabs,.footNav{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.footNav{margin-left:auto}
+.workTools:has(>.modeTabs[hidden]){display:none}
+.wideDetail{display:none}
+.modeTabs button,.action,.bookPaging button{min-height:44px;padding:5px 12px;border-radius:7px;line-height:1.22;font-weight:620;font-size:.93rem}
+.modeTabs button{border:1px solid transparent;color:#4b6759}
+.modeTabs button[aria-selected="true"]{background:#fff;border-color:#9eb8a7;color:#1b503e;box-shadow:0 1px 2px #24432e12}
+.modeTabs button:hover,.back:hover,.bookPaging button:hover{background:#e3ece4}
+.back,.bookPaging button{color:#325b49;border:1px solid #c1d1c5}
+.next{color:#fff;background:#245c4b}
+.next:hover{background:#164a3a}
+.navStep:disabled,.action:disabled,.editorActions button:disabled,.bookPaging button:disabled{background:#edf1ed;color:#5a645c;border-color:#d6ded7;cursor:default}
+.navStep:disabled .navCode{background:#e7ebe7}
+.content{padding:clamp(10px,1.5vh,20px) clamp(12px,1.8vw,25px)}
+.lead{font-size:1.03rem;line-height:1.43;max-width:102ch}
+.specimens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:clamp(7px,1vw,15px);margin-top:12px;align-items:start}
+.specimen{min-width:0;border:1px solid #ccdbcf;border-radius:11px;overflow:hidden;background:#f7faf6}
+.sampleHead{min-height:65px;display:grid;align-content:center;justify-items:start;gap:3px;padding:9px 12px;background:#eaf2ea}
+.formula{white-space:nowrap;font:600 clamp(1.28rem,2vw,1.65rem)/1.12 Georgia,serif;color:#174a3e}
+.chemname{font-size:.87rem;font-weight:500;line-height:1.2;color:#435e50;overflow-wrap:anywhere}
+.evidence{padding:7px 12px 0;border-top:1px solid #d3e1d6}
+.evidence ul{list-style:none;display:grid;gap:1px;margin:0;padding:0}
+.evidence li{font-size:.97rem}
+.fold summary{display:list-item;align-content:center;min-height:44px;color:#225b47;font-size:.9rem;font-weight:625}
+.fold p{padding:2px 0 4px 9px;border-left:2px solid #bacfbd;margin:0 0 9px;color:#3b5847}
+.ruleEditor{max-width:96ch;margin:0 auto}
+.ruleEditor label,.paperBox h3,.bookEntry h3{display:block;font-size:1rem;font-weight:700;margin:5px 0}
+.ruleEditor .direction{font-size:1.02rem;line-height:1.4;margin:0 0 7px}
+.ruleEditor textarea{display:block;width:100%;min-height:62px;padding:8px 11px;border:1px solid #90ab99;border-radius:8px;background:#fff;color:var(--ink);resize:vertical;font:inherit;line-height:1.4}
+.editorActions{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0 4px}
+.editorActions button{min-height:44px;padding:5px 12px;border:1px solid #a9c1b0;border-radius:7px;font-size:.94rem;font-weight:620;background:#fff;color:#214e3c}
+.editorActions .feedbackBtn:enabled{background:#245c4b;border-color:#245c4b;color:#fff}
+.compareState{font-size:.89rem;color:#4f6455}
+#ruleReference,.paperBox{margin:8px 0 0;border-left:3px solid #b58941;border-radius:0 8px 8px 0;padding:9px 12px;background:var(--cream)}
+#ruleReference h3,.paperBox h3{font-size:1rem;margin:0 0 3px;color:#624a25}
+.returnBook{display:inline-block;margin-top:8px;border:1px solid #90ab99;background:#edf5ed;color:#21503c}
+.paperBox{margin:0 0 12px}
+.paperBox p+p{margin-top:3px}
+.bookPaging{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.bookPaging button{min-width:44px}
+.bookPaging label{font-weight:600;margin-right:2px}
+.bookPaging select{max-width:100%;min-width:0;min-height:44px;border:1px solid #a3bcab;border-radius:7px;background:white;padding:5px 8px}
+.bookEntry{padding:8px 1px}
+.ownText{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:800px){
+ .ruleEditor:has(#ruleReference){max-width:none;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:clamp(14px,2.4vw,36px);align-items:start}
+ .ruleEditor:has(#ruleReference)>*{grid-column:1}
+ .ruleEditor:has(#ruleReference)>.ruleCompareColumn{grid-column:2;grid-row:1 / span 5}
+ .ruleEditor #ruleReference{margin:0}
+ .ruleEditor .returnBook{justify-self:start}
+ .content:has(.bookPaging){display:grid;grid-template-columns:minmax(0,.71fr) minmax(0,1.35fr);gap:3px 20px;align-items:start}
+ .content>.paperBox{grid-column:1;grid-row:1 / span 2}
+ .content>.bookPaging,.content>.bookEntry{grid-column:2}
+ .bookPaging{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px}
+ .bookPaging label{grid-column:1/-1;font-size:.86rem}
+ .bookPaging select{width:100%}
+}
+@media(min-width:741px) and (max-height:680px){
+ .rail nav{max-height:68dvh}
+ .mast{padding-block:3px}.wrap{padding-block:6px}
+ .workHead{padding-block:7px}.content{padding-block:8px}
+}
+@media(min-width:741px) and (max-height:610px){
+ .bookPaging label{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+ .bookEntry{padding-block:3px}.bookEntry h3{margin-block:2px}
+ .specimens{margin-top:7px}.sampleHead{min-height:0;padding:6px 10px}.evidence{padding:4px 10px 0}
+ .specimen .fold p{display:none}
+ .wideDetail:not([hidden]){display:block;margin:6px 0 0;padding:5px 10px;border-left:3px solid #87a892;background:#f3f7f1;border-radius:0 6px 6px 0;font-size:.94rem}
+}
+@media(max-width:740px){
+ .mast{gap:10px}.mark{display:none}.course{font-size:.73rem}
+ .specimens{grid-template-columns:repeat(2,minmax(0,1fr))}.sampleHead{min-height:54px}
+ .workHead{padding-block:8px}.workTools{gap:4px}
+}
+@media(max-width:590px){
+ .mast{display:block;padding-block:6px}.identity{margin-bottom:4px}.identity>div{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+ .course{order:1}.workHead{align-items:flex-start;gap:5px}.kicker{font-size:.67rem}
+ h2{font-size:1.25rem}.rail summary{padding-inline:7px;font-size:.84rem;column-gap:7px}#bookProgress{font-size:.67rem}
+ .rail nav{width:min(394px,calc(100vw - 38px))}.navStep{gap:5px;font-size:.84rem}
+ .workTools{padding:3px 7px;gap:5px}.modeTabs button,.action{font-size:.86rem;padding-inline:8px}
+ .footNav{gap:4px}.sampleHead{padding:7px 8px}.evidence{padding-inline:8px}
+ .fold summary{font-size:.83rem}.bookPaging label{flex:1 1 100%}
+}
+@media (min-width:900px) and (min-height:750px), (min-width:740px) and (min-height:980px){
+ :root{
+  --reading-step:clamp(0px,calc((100dvh - 740px) * .06),8px);
+  --task-text:calc(1.125rem + .35 * var(--reading-step));
+  --touch-height:calc(48px + .5 * var(--reading-step));
+ }
+ .content{padding-block:clamp(16px,2.4vh,24px)}
+ .lead,.ruleEditor .direction{font-size:var(--task-text);line-height:1.42}
+ .specimens{gap:clamp(9px,1.3vw,18px);margin-top:16px}
+ .sampleHead{min-height:76px;padding:10px 13px}
+ .formula{font-size:clamp(1.65rem,2.55vw,2.15rem)}
+ .chemname,.compareState{font-size:1rem}
+ .evidence li,.fold p,.ruleEditor textarea,.ownText,#ruleReference p,.paperBox p{
+  font-size:calc(1.0625rem + .25 * var(--reading-step))
+ }
+ .ruleEditor textarea{min-height:calc(84px + var(--reading-step));line-height:1.45}
+ .modeTabs button,.action,.editorActions button,.bookPaging select,.fold summary{
+  font-size:1rem;min-height:var(--touch-height)
+ }
+ .ruleEditor label,.bookEntry h3{font-size:1.1rem}
+ #topGlasbert .speech p{font-size:calc(1rem + .2 * var(--reading-step))}
+}
+</style>
+</head>
+<body>
+<header class="pageHeader"><div class="mast">
+ <div class="identity"><span class="mark" aria-hidden="true">e⁻</span><div><p class="course">Chemie · 10 NTG</p><h1>Oxidationszahlen</h1></div></div>
+ <div id="topGlasbert"></div>
+</div></header>
+<main class="wrap">
+<article class="work" aria-labelledby="heading">
+ <div class="workHead">
+  <div><p class="kicker" id="kicker"></p><h2 id="heading" tabindex="-1"></h2></div>
+  <details class="rail" id="rail"><summary>Station wählen<span id="bookProgress" aria-live="polite"></span></summary><nav id="navigation" aria-label="Abschnitte des Lernwegs"></nav></details>
+ </div>
+ <div class="workTools">
+  <div class="modeTabs" id="modeTabs" role="tablist" aria-label="Arbeitsschritt">
+   <button id="evidenceTab" role="tab" aria-controls="paneEvidence">Beispiele untersuchen</button><button id="ruleTab" role="tab" aria-controls="paneRule">Meine Regel</button>
+  </div>
+  <div id="stationActions" class="footNav" aria-label="Zwischen Stationen wechseln"><button class="action back" id="back">Zurück</button><button class="action next" id="next"></button></div>
+ </div>
+ <div class="content" id="content"></div>
+</article>
+</main>
+<script>
+const cards = [
+  {
+    id: '1',
+    title: 'Elementare Stoffe',
+    question: 'Vergleiche ein einzelnes Heliumatom, ein Wasserstoffmolekül und ein Stück Magnesium. Was fällt dir an den Oxidationszahlen ihrer Atome auf?',
+    examples: [
+      { formula: 'He', name: 'Helium', lines: ['He hat die OZ 0'], detail: 'Helium liegt als einzelne, ungeladene Atome vor.' },
+      { formula: 'H₂', name: 'Wasserstoff', lines: ['Beide H haben die OZ 0'], detail: 'Bei der Aufteilung der H–H-Bindung erhält jedes H-Atom ein Elektron.' },
+      { formula: 'Mg', name: 'Magnesium', lines: ['Jedes Mg hat die OZ 0'], detail: 'Auch im Metallgitter sind ausschließlich Atome eines Elements beteiligt.' }
+    ],
+    compare: 'Welche Aussage gilt für ein einzelnes He-Atom ebenso wie für jedes Atom in H₂ oder in einem Stück Magnesium?',
+    hint: 'Gibt es in einem dieser Stoffe Atome eines zweiten Elements, denen man Elektronen bevorzugt zuordnen könnte?',
+    rule: 'In einem elementaren Stoff hat jedes Atom die Oxidationszahl 0. Das gilt auch für Moleküle wie H₂ und für Metalle wie Mg.'
+  },
+  {
+    id: '2',
+    title: 'Einatomige Ionen',
+    question: 'Vergleiche die Ladung am Formelsymbol mit der Oxidationszahl. Was fällt bei positiven und negativen Ionen auf?',
+    examples: [
+      { formula: 'Na⁺', name: 'Natrium-Ion', lines: ['Na hat die OZ +I'], detail: 'Gegenüber dem neutralen Na-Atom fehlt ein Elektron.' },
+      { formula: 'Mg²⁺', name: 'Magnesium-Ion', lines: ['Mg hat die OZ +II'], detail: 'Gegenüber dem neutralen Mg-Atom fehlen zwei Elektronen.' },
+      { formula: 'O²⁻', name: 'Oxid-Ion', lines: ['O hat die OZ −II'], detail: 'Gegenüber dem neutralen O-Atom sind zwei Elektronen hinzugekommen.' }
+    ],
+    compare: 'Wie liest du Betrag und Vorzeichen der Oxidationszahl an der Formel eines einatomigen Ions ab?',
+    hint: 'Vergleiche Mg²⁺ mit O²⁻. Worin stimmen die beiden Ladungen überein? Worin unterscheiden sie sich?',
+    rule: 'Bei einem einatomigen Ion entspricht die Oxidationszahl seiner Ladungszahl einschließlich des Vorzeichens.'
+  },
+  {
+    id: '3',
+    title: 'Neutrale Moleküle',
+    question: 'Bilde für jedes Molekül die Summe der Oxidationszahlen. Wie oft geht der Wert jedes Elements ein?',
+    examples: [
+      { formula: 'HCl', name: 'Chlorwasserstoff', lines: ['1 H mit +I', '1 Cl mit −I'], detail: '(+1) + (−1) = 0' },
+      { formula: 'H₂O', name: 'Wasser', lines: ['2 H mit je +I', '1 O mit −II'], detail: '2 · (+1) + (−2) = 0' },
+      { formula: 'CO₂', name: 'Kohlenstoffdioxid', lines: ['1 C mit +IV', '2 O mit je −II'], detail: '(+4) + 2 · (−2) = 0' }
+    ],
+    compare: 'Welcher Zusammenhang besteht zwischen der Summe und der Gesamtladung eines neutralen Moleküls?',
+    hint: 'Der tiefgestellte Index gibt an, wie viele Atome eines Elements du zählen musst.',
+    rule: 'In einem neutralen Molekül ist die Summe der Oxidationszahlen aller Atome 0. Jedes Atom geht einzeln in die Summe ein.'
+  },
+  {
+    id: '4',
+    title: 'Mehratomige Ionen',
+    question: 'Bilde wieder die Summe. Vergleiche sie diesmal mit der Ladung oben rechts an der Ionenformel.',
+    examples: [
+      { formula: 'OH⁻', name: 'Hydroxid-Ion', lines: ['1 O mit −II', '1 H mit +I'], detail: '(−2) + (+1) = −1' },
+      { formula: 'NH₄⁺', name: 'Ammonium-Ion', lines: ['1 N mit −III', '4 H mit je +I'], detail: '(−3) + 4 · (+1) = +1' },
+      { formula: 'SO₄²⁻', name: 'Sulfat-Ion', lines: ['1 S mit +VI', '4 O mit je −II'], detail: '(+6) + 4 · (−2) = −2' }
+    ],
+    compare: 'Wie lässt sich die Summenregel für neutrale Moleküle auf positiv und negativ geladene Molekül-Ionen erweitern?',
+    hint: 'Vergleiche OH⁻ mit SO₄²⁻. Was ändert sich an der Summe, wenn das Ion zwei negative Ladungen trägt?',
+    rule: 'In einem Molekül-Ion entspricht die Summe der Oxidationszahlen aller Atome der Ladungszahl des gesamten Ions.'
+  },
+  {
+    id: '5a',
+    title: 'Metalle und Fluor',
+    question: 'Bei Verbindungen prüfst du die Regeln in der Reihenfolge 5a bis 5d. Ein früher festgelegter Wert hat Vorrang. Vergleiche zuerst die Metallatome und anschließend die Fluoratome. Welche Gemeinsamkeiten findest du?',
+    examples: [
+      { formula: 'NaCl', name: 'Natriumchlorid', lines: ['Na hat +I', 'Cl hat −I'], detail: 'Auf jedes Na⁺-Ion kommt ein Cl⁻-Ion. Die beiden Beiträge gleichen sich aus.' },
+      { formula: 'MgF₂', name: 'Magnesiumfluorid', lines: ['Mg hat +II', 'Beide F haben −I'], detail: 'Ein Mg mit +II gleicht die Beiträge von zwei F mit je −I aus.' },
+      { formula: 'HF', name: 'Fluorwasserstoff', lines: ['H hat +I', 'F hat −I'], detail: 'Fluor zieht das Bindungselektronenpaar stärker an als Wasserstoff.' }
+    ],
+    compare: 'Was kannst du für die hier betrachteten Metalle über das Vorzeichen sagen? Welche genauere Aussage ist für Fluor möglich?',
+    hint: 'Vergleiche Na mit Mg und dann F in MgF₂ mit F in HF.',
+    rule: 'Metallatome haben in den hier betrachteten Verbindungen positive Oxidationszahlen. Fluor hat in Verbindungen stets die Oxidationszahl −I.'
+  },
+  {
+    id: '5b',
+    title: 'Wasserstoff',
+    question: 'Vergleiche Wasserstoff in HCl und H₂O mit Wasserstoff in den beiden Metallhydriden. Wann wechselt sein Vorzeichen?',
+    examples: [
+      { formula: 'HCl', name: 'Chlorwasserstoff', lines: ['H hat +I', 'Cl hat −I'], detail: 'Das Bindungspaar wird dem elektronegativeren Chlor zugeordnet.' },
+      { formula: 'H₂O', name: 'Wasser', lines: ['Beide H haben +I', 'O hat −II'], detail: 'Beide O–H-Bindungspaare werden dem Sauerstoff zugeordnet.' },
+      { formula: 'LiH', name: 'Lithiumhydrid', lines: ['Li hat +I', 'H hat −I'], detail: 'Das H-Atom ist elektronegativer als das Li-Atom.' },
+      { formula: 'CaH₂', name: 'Calciumhydrid', lines: ['Ca hat +II', 'Beide H haben −I'], detail: 'Die beiden H mit je −I gleichen den Beitrag von Ca mit +II aus.' }
+    ],
+    compare: 'Formuliere den häufigen Wert für H und die Ausnahme bei Metallhydriden. Wie hängt die Ausnahme mit Regel 5a zusammen?',
+    hint: 'Lege zuerst das Vorzeichen des Metallatoms fest. Welches Vorzeichen braucht dann der Wasserstoff?',
+    rule: 'Wasserstoff hat in Verbindungen meist die Oxidationszahl +I. In Metallhydriden wie LiH und CaH₂ hat er −I.'
+  },
+  {
+    id: '5c',
+    title: 'Sauerstoff',
+    question: 'Vergleiche Sauerstoff in vier Verbindungen. Welche früheren Regeln helfen dir, die beiden abweichenden Werte zu erklären?',
+    examples: [
+      { formula: 'H₂O', name: 'Wasser', lines: ['2 H mit je +I', '1 O mit −II'], detail: '2 · (+1) + (−2) = 0' },
+      { formula: 'CO₂', name: 'Kohlenstoffdioxid', lines: ['1 C mit +IV', '2 O mit je −II'], detail: '(+4) + 2 · (−2) = 0' },
+      { formula: 'OF₂', name: 'Sauerstoffdifluorid', lines: ['1 O mit +II', '2 F mit je −I'], detail: 'Regel 5a legt für jedes F den Wert −I fest. O gleicht beide Beiträge aus.' },
+      { formula: 'H₂O₂', name: 'Wasserstoffperoxid', lines: ['2 H mit je +I', '2 O mit je −I'], detail: 'Nach Regel 5b hat hier jedes H den Wert +I. Die beiden gleichwertigen O-Atome gleichen zusammen +2 aus.' }
+    ],
+    compare: 'Halte den häufigen Wert von O fest. Erkläre anschließend für OF₂ und H₂O₂ jeweils, welche frühere Regel Vorrang hat.',
+    hint: 'Beginne bei OF₂ mit Fluor und bei H₂O₂ mit Wasserstoff. Beachte die Anzahl der Atome.',
+    rule: 'Sauerstoff hat in Verbindungen meist die Oxidationszahl −II. In OF₂ hat er +II, in H₂O₂ hat jedes O-Atom −I.'
+  },
+  {
+    id: '5d',
+    title: 'Chlor, Brom und Iod',
+    question: 'Vergleiche die ersten drei Verbindungen. Was ändert sich für Brom, wenn es im Bromat-Ion an Sauerstoff gebunden ist?',
+    examples: [
+      { formula: 'HCl', name: 'Chlorwasserstoff', lines: ['H hat +I', 'Cl hat −I'], detail: 'Bei der Zuordnung erhält Cl das H–Cl-Bindungspaar.' },
+      { formula: 'HBr', name: 'Bromwasserstoff', lines: ['H hat +I', 'Br hat −I'], detail: 'Bei der Zuordnung erhält Br das H–Br-Bindungspaar.' },
+      { formula: 'HI', name: 'Iodwasserstoff', lines: ['H hat +I', 'I hat −I'], detail: 'Bei der Zuordnung erhält I das H–I-Bindungspaar.' },
+      { formula: 'BrO₃⁻', name: 'Bromat-Ion', lines: ['1 Br mit +V', '3 O mit je −II'], detail: 'Die drei O tragen zusammen −6 bei. Mit Br ergibt sich (+5) + 3 · (−2) = −1.' }
+    ],
+    compare: 'Welche Gemeinsamkeit erkennst du bei Cl, Br und I? Erkläre an BrO₃⁻, warum du zuerst die Regeln 4 und 5c brauchst.',
+    hint: 'Die hochgestellte Ladung von BrO₃⁻ gehört dem ganzen Ion. Welchen Beitrag leisten seine drei O-Atome zum Ladungsausgleich?',
+    rule: 'Chlor, Brom und Iod haben in Verbindungen häufig die Oxidationszahl −I. Vorrangige Regeln können einen anderen Wert ergeben. Im Bromat-Ion hat Br die Oxidationszahl +V.'
+  }
+];
+
+function mountBond(host, model, changed, referenceAllowed, saveNotes) {
+  let refreshAllocation = () => {};
+  const strokeKey = 'oz-bond-';
+  const elements = {
+    H:  { en: 2.20, valence: 1 },
+    C:  { en: 2.55, valence: 4 },
+    O:  { en: 3.44, valence: 6 },
+    Cl: { en: 3.16, valence: 7 },
+    Br: { en: 2.96, valence: 7 }
+  };
+  // Each bond represents one shared pair. Lone pairs belong to their atom in both views.
+  const samples = [
+    {
+      formula: 'HCl', name: 'Chlorwasserstoff', box: '58 21 184 95',
+      atoms: [['H', 100, 68], ['Cl', 200, 68, ['top', 'right', 'bottom']]],
+      bonds: [[0, 1]], groups: [[0, 'H'], [1, 'Cl']],
+      question: 'Vergleiche die EN-Werte von H und Cl. Welchem Atom würdest du das Bindungspaar zurechnen?',
+      observation: 'Bei der formalen heterolytischen Zuordnung erhält Cl beide Bindungselektronen. Zusammen mit seinen drei freien Elektronenpaaren sind ihm acht Elektronen zugeordnet.'
+    },
+    {
+      formula: 'H₂', name: 'Wasserstoff', box: '58 21 184 95',
+      atoms: [['H', 100, 68], ['H', 200, 68]], bonds: [[0, 1]],
+      groups: [[0, 'H links'], [1, 'H rechts']],
+      question: 'Die beiden H-Atome haben dieselbe EN. Wie kannst du das Bindungspaar aufteilen?',
+      observation: 'Bei der formalen homolytischen Zuordnung entfällt je ein Bindungselektron auf jedes H-Atom. Beide H-Atome haben dieselbe EN.'
+    },
+    {
+      formula: 'H₂O', name: 'Wasser', noteKey: 'wasser', box: '0 0 300 148',
+      atoms: [['H', 83, 108], ['O', 150, 54, ['upper-left', 'upper-right']], ['H', 217, 108]],
+      bonds: [[0, 1], [1, 2]], groups: [[0, 'H (je Atom)'], [1, 'O']],
+      question: 'Betrachte die beiden O–H-Bindungen. Wie viele Elektronen werden dem Sauerstoff insgesamt zugerechnet?',
+      observation: 'O erhält beide Bindungspaare und behält seine zwei freien Paare. Jedes H hat in dieser Bilanz null zugeordnete Elektronen.'
+    },
+    {
+      formula: 'C₂H₅OH', name: 'Ethanol', noteKey: 'ethanol', box: '0 0 382 173',
+      atoms: [
+        ['H', 35, 86], ['C', 106, 86], ['C', 178, 86],
+        ['O', 256, 86, ['top', 'bottom']], ['H', 332, 86],
+        ['H', 106, 28], ['H', 106, 144], ['H', 178, 28], ['H', 178, 144]
+      ],
+      bonds: [[0, 1], [1, 2], [2, 3], [3, 4], [1, 5], [1, 6], [2, 7], [2, 8]],
+      groups: [[1, 'C in CH₃'], [2, 'C in CH₂'], [3, 'O'], [0, 'H (je Atom)']],
+      question: 'Vergleiche die Nachbarn der beiden C-Atome. Welche Bindung macht für ihre Elektronenbilanz den Unterschied?',
+      observation: 'Die C-Atome teilen das C–C-Paar. CH₃-C erhält drei C–H-Paare, CH₂-C zwei. Das C–O-Paar erhält O.'
+    },
+    {
+      formula: 'BrO₃⁻', name: 'Bromat-Ion', noteKey: 'bromat', box: '0 0 320 160', charge: '−',
+      atoms: [
+        ['Br', 150, 54, ['top']], ['O', 64, 54, ['top', 'left', 'bottom']],
+        ['O', 236, 54, ['top', 'right', 'bottom']], ['O', 150, 118, ['left', 'right', 'bottom']]
+      ],
+      bonds: [[0, 1], [0, 2], [0, 3]], groups: [[0, 'Br'], [1, 'O (je Atom)']],
+      question: 'Betrachte die Grenzform mit drei Einfachbindungen. Welche Elektronen bleiben bei Brom, wenn du die Bindungspaare nach der EN zuordnest?',
+      observation: 'Jedes O erhält sein Br–O-Bindungspaar und behält seine drei freien Paare. Bei Br bleibt ein freies Paar. Die Summe der Oxidationszahlen ergibt die Ladung des Bromat-Ions: (+5) + 3 · (−2) = −1.'
+    }
+  ];
+  if (!Number.isInteger(model.sample) || !samples[model.sample]) model.sample = 0;
+  if (!Array.isArray(model.assigned)) model.assigned = [];
+  if (!Array.isArray(model.pairChoices)) model.pairChoices = [];
+  if (!model.notes || typeof model.notes !== 'object' || Array.isArray(model.notes)) model.notes = {};
+  const roman = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+  const oxidationNumber = n => n === 0 ? '0' : (n > 0 ? '+' : '−') + roman[Math.abs(n)];
+  const enText = n => n.toFixed(2).replace('.', ',');
+  const loneDirections = {
+    top: [0, -1], right: [1, 0], bottom: [0, 1], left: [-1, 0],
+    'upper-left': [-0.71, -0.71], 'upper-right': [0.71, -0.71]
+  };
+  const styles = `
+    .ozb {--b-ink:#163c37;--b-accent:#245f56;--b-line:#ceddd6;--b-paper:#f5f9f6;color:var(--b-ink);min-width:0;container-type:inline-size}
+    .ozb .ozb-samples {grid-area:samples;display:flex;flex-wrap:wrap;gap:4px;margin:0 0 .5rem}
+    .ozb button {font:inherit;line-height:1.2;min-height:44px;cursor:pointer}
+    .ozb button:focus-visible {outline:3px solid #b4671b;outline-offset:3px}
+    .ozb .ozb-samples button {padding:.35rem .85rem;border:1px solid var(--b-line);border-radius:9px;background:white;color:var(--b-ink);font-weight:650}
+    .ozb .ozb-samples button[aria-pressed=true] {background:#e0eee6;border-color:var(--b-accent);box-shadow:inset 0 0 0 1px var(--b-accent)}
+    .ozb .ozb-workbench {display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"model question" "model balance";align-items:start;gap:.5rem 1.15rem}
+    .ozb .ozb-question {grid-area:question;font-size:1rem;line-height:1.37;margin:0}
+    .ozb .ozb-board {grid-area:model;border:1px solid var(--b-line);background:var(--b-paper);border-radius:13px;min-width:0;padding:.5rem .75rem}
+    .ozb .ozb-title {display:flex;gap:.15rem .65rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+    .ozb .ozb-title strong {font-size:1rem}
+    .ozb .ozb-en {font-size:.875rem;color:#3e5a52;font-variant-numeric:tabular-nums}
+    .ozb .ozb-svg {height:clamp(94px,15vh,150px);width:100%;display:block}
+    .ozb .ozb-svg[data-wide] {height:clamp(114px,18vh,170px)}
+    .ozb .ozb-line,.ozb .ozb-free {stroke-width:2.6;stroke-linecap:round}
+    .ozb .ozb-free {stroke:#244e45}
+    .ozb .ozb-tone {stop-color:#244e45;transition:stop-color .25s}
+    .ozb.is-assigned .ozb-gradient .ozb-tone {stop-color:#a34d12}
+    .ozb.is-assigned .ozb-gradient[data-share="0"] .ozb-right,
+    .ozb.is-assigned .ozb-gradient[data-share="2"] .ozb-left {stop-color:#82968e}
+    .ozb .ozb-symbol {fill:var(--b-ink);font:600 27px Georgia,serif;text-anchor:middle;dominant-baseline:central}
+    .ozb .ozb-tools,.ozb .ozb-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .4rem}
+    .ozb .ozb-legend {display:block;font-size:.88rem;line-height:1.3;color:#445c54;margin:0 0 .25rem}
+    .ozb .ozb-toggle {background:var(--b-accent);color:white;border:0;border-radius:9px;padding:.5rem .85rem;font-weight:650}
+    .ozb .ozb-choose {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem}
+    .ozb .ozb-choose button,.ozb .ozb-reset,.ozb .ozb-view {background:white;color:var(--b-accent);border:1px solid #adc2b8;border-radius:8px;padding:.35rem .7rem}
+    .ozb .ozb-choose button[aria-pressed=true] {border-color:var(--b-accent);background:#e0eee6;box-shadow:inset 0 0 0 1px var(--b-accent)}
+    .ozb .ozb-view {display:none;font-weight:650}
+    .ozb .ozb-picker {grid-area:samples;align-self:center;min-width:0}
+    .ozb .ozb-note-hint {margin:-.25rem 0 .45rem;font-size:.86rem;line-height:1.25;color:#445c54}
+    .ozb .ozb-note-slot {grid-area:balance;min-width:0}
+    .ozb .ozb-note {display:grid;gap:4px;min-width:0;color:var(--b-ink)}
+    .ozb .ozb-note-heading {display:flex;align-items:baseline;justify-content:space-between;gap:0 6px;flex-wrap:wrap}
+    .ozb .ozb-note label {font-size:.91rem;line-height:1.2;font-weight:650}
+    .ozb .ozb-note-status {color:#496354;font-size:.78rem;line-height:1.2}
+    .ozb .ozb-note-text {display:block;width:100%;min-width:0;min-height:48px;height:4.7rem;padding:6px 9px;
+      border:1px solid #91ab9b;border-radius:8px;font:inherit;font-size:1rem;line-height:1.3;
+      background:#fff;color:inherit;resize:vertical}
+    .ozb .ozb-model-foot:has(.ozb-note) {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:8px}
+    .ozb .ozb-model-foot .ozb-note-text {height:3.3rem}
+    .ozb .ozb-model-foot .ozb-note-text:focus-visible {outline:3px solid #ac5514;outline-offset:2px}
+    .ozb .ozb-note-slot:empty {display:none}
+    .ozb [hidden] {display:none}
+    .ozb table caption {text-align:left;font-weight:650;margin-bottom:.35rem}
+    .ozb .ozb-ledger {grid-area:balance;min-width:0;border-top:1px solid var(--b-line);padding-top:.4rem}
+    .ozb .ozb-ledger[hidden] {display:none}
+    .ozb .ozb-ledger p {margin:.4rem 0 0;font-size:.94rem;line-height:1.35}
+    .ozb table {width:100%;border-collapse:collapse;margin:0;font-variant-numeric:tabular-nums;font-size:.9rem}
+    .ozb th,.ozb td {text-align:center;padding:.21rem .25rem;border-bottom:1px solid var(--b-line);line-height:1.25}
+    .ozb th:first-child,.ozb td:first-child {text-align:left}
+    .ozb th {font-weight:650}
+    .ozb td:last-child {font-weight:700;color:var(--b-accent)}
+    @media(min-width:900px) and (min-height:750px), (min-width:740px) and (min-height:980px){
+      .ozb {
+        --b-text:calc(18px + .35 * var(--reading-step,0px));
+        --b-detail:calc(16px + .25 * var(--reading-step,0px));
+      }
+      .ozb .ozb-inner {
+        display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);
+        grid-template-areas:"samples question" "model balance";align-items:start;
+        gap:clamp(10px,1.5dvh,17px) clamp(16px,2vw,30px);
+      }
+      .ozb .ozb-workbench {display:contents}
+      .ozb .ozb-samples {margin:0;gap:6px}
+      .ozb .ozb-note-hint {margin:4px 0 0}
+      .ozb .ozb-note-text {font-size:var(--b-detail)}
+      .ozb button {min-height:calc(48px + .5 * var(--reading-step,0px));font-size:calc(17px + .25 * var(--reading-step,0px))}
+      .ozb .ozb-question,.ozb .ozb-title strong {font-size:var(--b-text);line-height:1.35}
+      .ozb .ozb-question {align-self:center}
+      .ozb .ozb-board {padding:10px clamp(11px,1.1vw,17px)}
+      .ozb .ozb-en,.ozb .ozb-legend,.ozb table {font-size:var(--b-detail)}
+      .ozb .ozb-svg {height:clamp(156px,21dvh,232px)}
+      .ozb .ozb-svg[data-wide] {height:clamp(181px,24.5dvh,263px)}
+      .ozb .ozb-tools,.ozb .ozb-actions,.ozb .ozb-choose {gap:6px}
+      .ozb .ozb-actions,.ozb .ozb-choose {min-width:0;max-width:100%}
+      .ozb .ozb-legend {margin-bottom:6px}
+      .ozb .ozb-ledger p {font-size:calc(17px + .2 * var(--reading-step,0px))}
+      .ozb .ozb-ledger th {hyphens:auto;overflow-wrap:anywhere}
+    }
+    @media(min-width:741px) and (max-height:680px){
+      .ozb .ozb-inner{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-areas:"samples question" "model balance";align-items:start;gap:.45rem .9rem}
+      .ozb .ozb-workbench{display:contents}
+      .ozb .ozb-samples{margin:0}
+      .ozb .ozb-note-hint{margin:1px 0 0}
+      .ozb .ozb-model-foot .ozb-note-text{height:48px}
+      .ozb .ozb-question{align-self:center;line-height:1.28}
+      .ozb .ozb-ledger{padding-top:.25rem}
+      .ozb .ozb-svg{height:80px}
+      .ozb .ozb-svg[data-wide]{height:104px}
+    }
+    @media(min-width:741px) and (max-height:580px){
+      .ozb table caption{margin-bottom:.15rem}
+      .ozb th,.ozb td{padding-block:.12rem}
+      .ozb .ozb-ledger p{margin-top:.25rem}
+    }
+    @container(max-width:650px){
+      .ozb .ozb-workbench{display:flex;flex-direction:column;align-items:stretch;gap:.5rem}
+      .ozb .ozb-question{order:-2}
+      .ozb .ozb-note-slot{order:-1}
+      .ozb .ozb-samples button{padding-inline:.65rem}
+      .ozb .ozb-ledger,.ozb.is-reading .ozb-board{display:none}
+      .ozb.is-reading .ozb-ledger,.ozb .ozb-view{display:block}
+      .ozb.is-reading .ozb-board:has(.ozb-note),.ozb.is-reading .ozb-model-foot:has(.ozb-note){display:contents}
+      .ozb.is-reading .ozb-board:has(.ozb-note)>:not(.ozb-model-foot),.ozb.is-reading .ozb-model-foot .ozb-tools{display:none}
+      .ozb .ozb-view{align-self:flex-start}
+    }
+    @media(prefers-reduced-motion:reduce){.ozb .ozb-tone{transition:none}}
+  `;
+  function graph(sample) {
+    const parts = [];
+    const gradients = [];
+    for (const [i,[left,right]] of sample.bonds.entries()) {
+      const [ls,lx,ly] = sample.atoms[left], [rs,rx,ry] = sample.atoms[right];
+      const dx = rx-lx, dy = ry-ly, length = Math.hypot(dx,dy);
+      const ux = dx/length, uy = dy/length;
+      const startPad = ls.length > 1 ? 20 : 15, endPad = rs.length > 1 ? 20 : 15;
+      const points = 'x1="' + (lx+ux*startPad) + '" y1="' + (ly+uy*startPad) +
+        '" x2="' + (rx-ux*endPad) + '" y2="' + (ry-uy*endPad) + '"';
+      const id = strokeKey+i;
+      gradients.push('<linearGradient id="'+id+'" class="ozb-gradient" gradientUnits="userSpaceOnUse" '+points+'>' +
+        '<stop offset="25%" class="ozb-tone ozb-left"/><stop offset="75%" class="ozb-tone ozb-right"/></linearGradient>');
+      parts.push('<line class="ozb-line" stroke="url(#'+id+')" '+points+'/>');
+    }
+    for (const [sym,x,y,pairs=[]] of sample.atoms) {
+      parts.push('<text class="ozb-symbol" x="'+x+'" y="'+y+'">'+sym+'</text>');
+      for (const direction of pairs) {
+        const [ux,uy] = loneDirections[direction];
+        const cx = x+ux*22, cy = y+uy*22, halfLength = 7.5;
+        parts.push('<line class="ozb-free" x1="'+(cx-uy*halfLength)+'" y1="'+(cy+ux*halfLength)+
+          '" x2="'+(cx+uy*halfLength)+'" y2="'+(cy-ux*halfLength)+'"/>');
+      }
+    }
+    if (sample.charge) {
+      parts.push('<path d="M37 18H26V150H37M269 18H280V150H269" fill="none" stroke="#244e45" stroke-width="2"/>',
+        '<text class="ozb-symbol" x="294" y="16">'+sample.charge+'</text>');
+    }
+    return '<defs>'+gradients.join('')+'</defs>'+parts.join('');
+  }
+  function allocate(sample, choice = null) {
+    const assigned = sample.atoms.map(atom => (atom[3] || []).length * 2);
+    const shares = sample.bonds.map(([left,right]) => {
+      const l = elements[sample.atoms[left][0]].en, r = elements[sample.atoms[right][0]].en;
+      const share = choice ?? (l === r ? 1 : l < r ? 2 : 0);
+      assigned[left] += 2-share;
+      assigned[right] += share;
+      return share;
+    });
+    return {assigned,shares};
+  }
+  function mountSampleNote(section, sample) {
+    const note = document.createElement('div');
+    note.className = 'ozb-note';
+    note.innerHTML = '<div class="ozb-note-heading"><label for="ozb-note-text">Meine Notiz</label>' +
+      '<span class="ozb-note-status" role="status"></span></div>' +
+      '<textarea id="ozb-note-text" class="ozb-note-text" rows="2" aria-describedby="ozb-question"></textarea>';
+    const input = note.querySelector('textarea');
+    input.setAttribute('aria-label','Meine Notiz · ' + sample.name);
+    input.placeholder = 'Meine Überlegung …';
+    const stored = model.notes[sample.noteKey];
+    input.value = typeof stored === 'string' ? stored : '';
+    const status = note.querySelector('.ozb-note-status');
+    input.addEventListener('input', () => {
+      model.notes[sample.noteKey] = input.value;
+      const message = saveNotes() ? 'Gespeichert' : 'Nur für diese Sitzung';
+      if (status.textContent !== message) status.textContent = message;
+    });
+    section.querySelector('.ozb-note-slot').append(note);
+    return note;
+  }
+  function draw() {
+    const sample = samples[model.sample];
+    const reference = allocate(sample);
+    const interactive = model.sample < 2;
+    const symbols = [...new Set(sample.atoms.map(a => a[0]))];
+    const labels = model.sample === 1 ? ['H links', 'teilen', 'H rechts'] : ['zu H', 'teilen', 'zu Cl'];
+    const choices = interactive ? '<div class="ozb-choose" role="group" aria-label="Bindungselektronen selbst zuordnen">' +
+      labels.map((label,i)=>'<button type="button" data-ozb-choice="' + i + '">' + label + '</button>').join('') + '</div>' : '';
+    host.innerHTML = '<style>' + styles + '</style><div class="ozb"><div class="ozb-inner">' +
+      '<div class="ozb-picker"><div class="ozb-samples" role="group" aria-label="Teilchen wählen">' +
+      samples.map((s, i) => '<button type="button" data-ozb-sample="' + i + '" aria-pressed="' + (i === model.sample) + '">' + s.formula + '</button>').join('') +
+      '</div>' + (interactive ? '<p class="ozb-note-hint">Ab Wasser kannst du deine Überlegungen direkt notieren.</p>' : '') +
+      '</div><div class="ozb-workbench"><p class="ozb-question" id="ozb-question">' + sample.question + '</p>' +
+      '<div class="ozb-board"><div class="ozb-title"><strong>' + sample.name + '</strong><span class="ozb-en">EN &nbsp;' +
+      symbols.map(sym => sym + ' ' + enText(elements[sym].en)).join(' · ') + '</span></div>' +
+      '<svg class="ozb-svg" ' + (sample.atoms.length > 3 ? 'data-wide ' : '') + 'viewBox="' + sample.box + '" role="img">' + graph(sample) + '</svg>' +
+      '<p class="ozb-legend"></p><div class="ozb-model-foot"><div class="ozb-tools">' + choices +
+      (interactive ? '<div class="ozb-actions" hidden><button class="ozb-toggle" type="button"></button><button class="ozb-reset" type="button">Zurücksetzen</button></div>' :
+        '<button class="ozb-toggle" type="button"></button>') + '</div></div></div>' +
+      '<div class="ozb-note-slot"></div><div class="ozb-ledger" id="ozb-balance" aria-live="polite" hidden></div>' +
+      '<button class="ozb-view" type="button" aria-controls="ozb-balance" aria-expanded="false" hidden>Elektronenbilanz ansehen</button></div></div></div>';
+    const section = host.querySelector('.ozb'), toggle = section.querySelector('.ozb-toggle');
+    const note = sample.noteKey ? mountSampleNote(section, sample) : null;
+    const choiceButtons = section.querySelectorAll('[data-ozb-choice]');
+    const balanceView = section.querySelector('.ozb-view');
+    function setBalanceView(reading) {
+      section.classList.toggle('is-reading', reading);
+      balanceView.textContent = reading ? 'Zurück zum Molekülmodell' : 'Elektronenbilanz ansehen';
+      balanceView.setAttribute('aria-expanded', String(reading));
+    }
+    balanceView.addEventListener('click', () => setBalanceView(!section.classList.contains('is-reading')));
+    function showAllocation() {
+      const choice = model.pairChoices[model.sample];
+      const hasChoice = interactive && [0,1,2].includes(choice);
+      const canCompare = referenceAllowed();
+      const showReference = canCompare && model.assigned[model.sample] === true && (!interactive || hasChoice);
+      const showLedger = hasChoice || showReference;
+      const allocation = hasChoice && !showReference ? allocate(sample, choice) : reference;
+      const ledger = section.querySelector('.ozb-ledger');
+      choiceButtons.forEach((button,i) => button.setAttribute('aria-pressed', String(!showReference && choice === i)));
+      section.querySelectorAll('.ozb-gradient').forEach((gradient,i) => {
+        gradient.dataset.share = String(allocation.shares[i]);
+      });
+      section.classList.toggle('is-assigned', showLedger);
+      ledger.hidden = !showLedger;
+      if (note) {
+        const slot = section.querySelector(showLedger ? '.ozb-model-foot' : '.ozb-note-slot');
+        if (note.parentNode !== slot) slot.append(note);
+      }
+      balanceView.hidden = !showLedger;
+      if (!showLedger) setBalanceView(false);
+      if (interactive) section.querySelector('.ozb-actions').hidden = !hasChoice;
+      toggle.textContent = interactive
+        ? (showReference ? 'Meine Zuordnung' : 'Mit EN vergleichen')
+        : (showReference ? 'Zur Strichformel' : 'Elektronen zuordnen');
+      toggle.hidden = !canCompare;
+      let legend = 'Ein Strich steht für ein Elektronenpaar.';
+      if (showLedger) {
+        if (interactive) {
+          const share = allocation.shares[0];
+          const owner = model.sample === 1 ? (share === 0 ? 'linken H-Atom' : 'rechten H-Atom') :
+            (share === 0 ? 'H-Atom' : 'Cl-Atom');
+          legend = share === 1 ? 'Zuordnung: je ein Bindungselektron pro Atom.' :
+            'Zuordnung: beide Bindungselektronen beim '+owner+'.';
+        } else {
+          legend = 'Die ockerfarbene Seite erhält das Paar. Ist der ganze Strich ockerfarben, erhält jedes Atom ein Elektron.';
+        }
+      } else if (!interactive && !canCompare) legend += ' Die Zuordnung öffnet sich nach dem Regelvergleich.';
+      section.querySelector('.ozb-legend').textContent = legend;
+      toggle.setAttribute('aria-pressed', String(showReference));
+      const description = sample.bonds.map(([a,b]) => sample.atoms[a][0] + '–' + sample.atoms[b][0]).join(', ');
+      let stateDescription = 'Jeder Strich zwischen zwei Atomen steht für ein bindendes Elektronenpaar. Kurze Striche am Atomsymbol stehen für freie Elektronenpaare.';
+      if (showLedger) {
+        const rows = sample.groups.map(([index, label]) => {
+          const valence = elements[sample.atoms[index][0]].valence;
+          const n = valence - allocation.assigned[index];
+          const charge = n > 0 ? '+' + n : String(n).replace('-', '−');
+          return '<tr><th scope="row">' + label + '</th><td>' + valence + '</td><td>' + allocation.assigned[index] +
+            '</td><td>' + (showReference ? oxidationNumber(n) : charge) + '</td></tr>';
+        }).join('');
+        const heading = showReference ? 'Zuordnung nach der Elektronegativität' : 'Deine Modellannahme';
+        const note = showReference ? sample.observation :
+          'Die letzte Spalte zeigt, welche Ladungszahl sich aus deiner Verteilung ergäbe.';
+        stateDescription = showReference ? sample.observation :
+          'Deine Modellannahme. ' + sample.groups.map(([i,label]) => label + ': ' + allocation.assigned[i] + (allocation.assigned[i] === 1 ? ' zugeordnetes Elektron' : ' zugeordnete Elektronen')).join('. ') + '.';
+        ledger.innerHTML = '<table><caption>' + heading + '</caption><thead><tr><th scope="col">Atom</th>' +
+          '<th scope="col">Valenz-e⁻</th><th scope="col">Zugeordnete e⁻</th><th scope="col">' +
+          (showReference ? 'OZ' : 'Ladungszahl') + '</th></tr></thead><tbody>' + rows + '</tbody></table><p>' + note + '</p>' +
+          (showReference ? '<p>OZ = Valenz-e⁻ des neutralen Atoms − zugeordnete e⁻.</p>' : '');
+      }
+      section.querySelector('svg').setAttribute('aria-label', sample.name + (sample.charge ? ', Gesamtladung ' + sample.charge + '1' : '') + '. Bindungen: ' + description + '. ' + stateDescription);
+    }
+    choiceButtons.forEach((button,i) => button.addEventListener('click', () => {
+      model.pairChoices[model.sample] = i;
+      model.tried[model.sample] = true;
+      model.assigned[model.sample] = false;
+      showAllocation();
+      changed();
+    }));
+    if (interactive) section.querySelector('.ozb-reset').addEventListener('click', () => {
+      model.pairChoices[model.sample] = null;
+      model.assigned[model.sample] = false;
+      showAllocation();
+      choiceButtons[0].focus({preventScroll:true});
+      changed();
+    });
+    toggle.addEventListener('click', () => {
+      if (!referenceAllowed()) return;
+      model.assigned[model.sample] = !model.assigned[model.sample];
+      showAllocation();
+      changed();
+    });
+    section.querySelectorAll('[data-ozb-sample]').forEach(el => el.addEventListener('click', () => {
+      model.sample = Number(el.dataset.ozbSample);
+      draw();
+      host.querySelector('[data-ozb-sample="' + model.sample + '"]').focus({preventScroll:true});
+      changed();
+    }));
+    refreshAllocation = showAllocation;
+    showAllocation();
+  }
+  draw();
+  return () => refreshAllocation();
+}
+
+const glasbertStyles = `
+  #topGlasbert {display:flex;align-items:center;gap:6px;min-width:0}
+  #topGlasbert .speech {position:relative;flex:1;min-width:0;padding:5px 11px;
+    background:#f3f8f2;border:1px solid #c8d8c8;border-radius:12px;
+    color:#213e34;font-size:.94rem;font-weight:400;line-height:1.32;
+    letter-spacing:normal;text-align:left;overflow-wrap:break-word}
+  #topGlasbert .speech::before {content:"";position:absolute;left:-5px;top:50%;
+    width:8px;height:8px;background:#f3f8f2;border:solid #c8d8c8;
+    border-width:0 0 1px 1px;transform:translateY(-50%) rotate(45deg);pointer-events:none}
+  #topGlasbert .speech strong {display:block;font-size:.8rem;line-height:1.2;color:#305e4a}
+  #topGlasbert .speech p {margin:0}
+  .oz-glasbert {
+    appearance:none; display:inline-flex; flex-direction:column; align-items:center;
+    justify-content:center; flex:0 0 auto; gap:0;
+    min-width:52px; min-height:52px; padding:2px 3px;
+    background:#e4efdf; color:#214b3b; border:1px solid #b9cbb9;
+    border-radius:12px; font:inherit; font-size:.73rem; font-weight:700;
+    line-height:1.12; cursor:pointer; touch-action:manipulation;
+  }
+  .oz-glasbert svg {width:clamp(46px,4.7vw,61px);height:auto;display:block}
+  .oz-glasbert .glasbert-mouth-concern {display:none}
+  .oz-glasbert .glasbert-arm-left {transform-origin:50px 57px}
+  .oz-glasbert:hover,.oz-glasbert:focus-visible {background:#edf5ef;border-color:#a8c3b3}
+  .oz-glasbert:focus-visible {outline:3px solid #a2551a;outline-offset:2px}
+  @media (prefers-reduced-motion:no-preference) {
+    .oz-glasbert:is(:hover,:focus-visible) .glasbert-arm-left {animation:oz-wave .48s ease-in-out}
+    @keyframes oz-wave {25%,75% {transform:rotate(9deg)} 50% {transform:rotate(-5deg)}}
+  }
+`;
+
+let glasbertFigureNumber = 0;
+let glasbertGuide;
+function topGlasbert() {
+  if (glasbertGuide) return glasbertGuide;
+  const slot = document.getElementById('topGlasbert');
+  const speech = element('div','','speech');
+  speech.id = 'glasbertBubble';
+  speech.setAttribute('role','status');
+  speech.setAttribute('aria-atomic','true');
+  const caption = element('strong'), message = element('p');
+  speech.append(caption,message);
+  const guide = {
+    onTip: null,
+    say(title, line) {
+      if (caption.textContent !== title) caption.textContent = title;
+      if (message.textContent !== line) message.textContent = line;
+    }
+  };
+  const button = createGlasbert(() => guide.onTip?.());
+  button.setAttribute('aria-label','Glasberts Tipp abrufen');
+  button.setAttribute('aria-controls',speech.id);
+  slot.append(button,speech);
+  glasbertGuide = guide;
+  return guide;
+}
+
+function createGlasbert(onTip) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'oz-glasbert';
+  const prefix = 'oz-glasbert-' + (++glasbertFigureNumber);
+  button.innerHTML = `<svg viewBox="0 0 144 124" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="${prefix}-glass" x1="0" x2="1"><stop stop-color="#e4f4ef"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#bedbd4"/></linearGradient>
+      <clipPath id="${prefix}-inner"><path d="M53 17h38v57c0 14-8 22-19 22S53 88 53 74Z"/></clipPath>
+    </defs>
+    <ellipse cx="73" cy="116" rx="39" ry="4" fill="#31533e" opacity=".1"/>
+    <g class="glasbert-leg" fill="none" stroke="#294b3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m61 91-3 15-10 6h17M83 91l4 16 10 6H80"/>
+    </g>
+    <g class="glasbert-arm glasbert-arm-left" fill="none" stroke="#294b3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M50 57 33 62 24 47"/><path d="m24 47-6-6m6 6-2-10m2 10 5-8"/>
+    </g>
+    <g class="glasbert-arm glasbert-arm-right" fill="none" stroke="#294b3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m94 58 17 7 7-12"/><path d="m118 53 5-7m-5 7 0-10m0 10-5-7"/>
+    </g>
+    <path d="M49 14h46v59c0 17-10 27-23 27S49 90 49 73Z" fill="url(#${prefix}-glass)" stroke="#294b3e" stroke-width="2.8"/>
+    <g clip-path="url(#${prefix}-inner)">
+      <path d="M51 72q10-6 21 0t21 0v28H51Z" fill="#9aba75"/>
+      <path d="M51 72q10-6 21 0t21 0" fill="none" stroke="#6f9455" stroke-width="1.5"/>
+      <circle cx="61" cy="82" r="3" fill="#e1edc7"/><circle cx="80" cy="87" r="2" fill="#e1edc7"/>
+    </g>
+    <path d="M56 23v46m1 13 3 7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
+    <path d="M46 10q26-5 52 0v9q-26 5-52 0Z" fill="#dceee7" stroke="#294b3e" stroke-width="2.6"/>
+    <path d="M48 11q24 4 48 0" fill="none" stroke="#fff" stroke-width="2"/>
+    <g class="glasbert-eyes" fill="#fff" stroke="#294b3e" stroke-width="1.7">
+      <ellipse cx="63" cy="45" rx="6.5" ry="8.5"/><ellipse cx="82" cy="45" rx="6.5" ry="8.5"/>
+      <ellipse cx="64" cy="46" rx="2.4" ry="4" fill="#294b3e" stroke="none"/><ellipse cx="81" cy="46" rx="2.4" ry="4" fill="#294b3e" stroke="none"/>
+    </g>
+    <g class="glasbert-brows" fill="none" stroke="#294b3e" stroke-width="2.2" stroke-linecap="round">
+      <path class="glasbert-brow-left" d="m57 33 11-1"/><path class="glasbert-brow-right" d="m77 32 10 1"/>
+    </g>
+    <path class="glasbert-mouth-smile" d="M63 60q9 11 19 0" fill="#fff" stroke="#294b3e" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="glasbert-mouth-concern" d="M65 63q8-4 15 0" fill="none" stroke="#294b3e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M55 56h4m27 0h4" stroke="#cc9b82" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  </svg><span>Tipp</span>`;
+  button.addEventListener('click', onTip);
+  return button;
+}
+
+// These cues choose a question for reflection. They do not grade a free-text rule.
+function ruleTip(id, text) {
+  const words = String(text ?? '').normalize('NFKC').toLowerCase()
+    .replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
+    .replace(/[−–‐‑‒—]/g, '-').replace(/([+-])\s+(?=\w)/g, '$1');
+  const has = pattern => pattern.test(words);
+  const zero = has(/\b(?:0|null)\b/);
+  const sumCue = /[σς∑]|summ|addier|zusammen|insgesamt|zaehl|ausgleich|aufheb|verrechn|plusrech/;
+  const sum = has(sumCue);
+  // Keep local claims separate from qualifications such as “aber” or “nicht immer”.
+  const clauses = words.split(/[.,;!?\n]|\b(?:aber|waehrend|hingegen|sondern)\b/);
+  const claims = (...cues) => clauses.some(part =>
+    !/\b(?:nicht|nie|niemals|kein\w*|ausser|ausgenommen|ausnahme\w*)\b/.test(part)
+    && cues.every(cue => cue.test(part)));
+  const absolute = /\b(?:immer|stets|ausnahmslos|grundsaetzlich)\b/;
+  const qualified = has(/\b(?:meist\w*|oft|haeufig|ausser|ausgenommen|ausnahme\w*|normalerweise|gewoehnlich)\b/);
+  const minusOne = has(/(?:-\s*|minus\s*)(?:1|i|eins)\b/);
+  const plusOne = has(/(?:\+\s*|plus\s*)(?:1|i|eins)\b/);
+  const minusTwo = has(/(?:-\s*|minus\s*)(?:2|ii|zwei)\b/);
+
+  switch (String(id)) {
+    case 'en':
+      if (claims(/unterschied|verschieden|ungleich|hcl\b/, /halbier|haelft|je(?:weils)? (?:ein|1)|gleichmaessig|\bgeteilt\b/))
+        return 'Vergleiche die EN-Werte bei HCl mit denen bei H₂. Bei welchem Molekül sind beide Atome gleich elektronegativ? Überprüfe daran, wann du das Bindungspaar teilen würdest.';
+      if (!has(/\bgleich|gleichmaessig|identisch|halbier|haelft|je (?:ein|1)|geteilt|aufteil|h2\b/))
+        return 'Schau dir auch H₂ an. Woran würdest du dort entscheiden, welches der beiden H-Atome die Elektronen bekommt?';
+      if (!has(/groess|hoeher|staerk|elektronegativer|unterschied|ungleich|verschieden|hcl\b/))
+        return 'Probiere dieselbe Zuordnung bei HCl. Welche Angabe hilft dir zu entscheiden, welchem Atom du das Paar zurechnest?';
+      return 'Spiele deinen Satz an HCl und H₂ durch. Kann jemand damit für jedes einzelne Elektron sagen, welchem Atom es zugerechnet wird?';
+    case '1':
+      if (!zero) return 'Vergleiche die Zahl bei He mit der Zahl an jedem H-Atom in H₂. Welcher Zahlenwert taucht in beiden Beispielen auf?';
+      if (!has(/element|atomsorte|reinstoff|ein(?:er|e|zige[nr]?) (?:atom|stoff)(?:sorte|art)|gleich(?:en|er|e) (?:atom|teilchen)/))
+        return 'H₂ und H₂O sind beide ungeladen. Woran erkennst du, auf welchen der beiden Stoffe deine Regel passt?';
+      return 'Lies deine Regel einmal für ein He-Atom und einmal für jedes der beiden H-Atome in H₂. Ist klar, worauf sich die Zahl bezieht?';
+    case '2':
+      if (claims(absolute, /positiv|plus|\+[1-9iv]/) || claims(/betrag/, /vorzeichen.{0,12}egal|ohne vorzeichen/))
+        return 'Mg²⁺ und O²⁻ tragen beide eine 2. Kannst du sie mit deiner Regel unterscheiden? Betrachte dafür das kleine Zeichen neben der 2.';
+      if (!has(/ladung|geladen|ladungszahl|plus|minus|vorzeichen|[+-][0-9iv]/))
+        return 'Schau auf das Zeichen oben rechts bei Mg²⁺ und O²⁻. Welche Information brauchst du neben der 2?';
+      if (!has(/einatom|einzel|atom.?ion|einem atom|ein atom/))
+        return 'Vergleiche O²⁻ und OH⁻. Bei welchem der beiden Ionen gehört die angeschriebene Ladung zu einem einzigen Atom? Grenze deinen Satz entsprechend ein.';
+      return 'Lies deine Regel für Mg²⁺ und O²⁻ laut vor. Lassen sich bei beiden die Größe der Zahl und ihr Vorzeichen bestimmen?';
+    case '3':
+      if (claims(/jedes? atom|alle atome|einzelne[nrms]? atom/, /\b(?:null|0)\b/) && !sum)
+        return 'In HCl siehst du am H und am Cl zwei verschiedene Werte. Welche Größe ergibt dort null, wenn du die einzelnen Atome und das ganze Molekül vergleichst?';
+      if (!sum) return 'Schau auf das O-Atom und die beiden H-Atome in H₂O. Welches Rechenzeichen verbindet ihre Beiträge zur Bilanz?';
+      if (!zero) return 'Rechne die Beiträge in H₂O und CO₂ zusammen. Was fällt dir am Ergebnis für beide neutralen Moleküle auf?';
+      return 'Würde jemand nach deinem Satz in CO₂ den Beitrag des Sauerstoffs zweimal zählen? Der kleine Index ist hier wichtig.';
+    case '4':
+      if (!has(/neutral|ungeladen/) && claims(sumCue, /\b(?:0|null)\b/))
+        return 'Probiere die Null mit NH₄⁺ aus. Was ergibt einmal −III plus viermal +I, und was bedeutet das hochgestellte Plus für deine Regel?';
+      if (!sum) return 'Bilde in NH₄⁺ aus einem N-Beitrag und vier H-Beiträgen eine Bilanz. Welche Größe an der Formel kannst du damit vergleichen?';
+      if (!has(/ladung|geladen|oben rechts|hochgestellt/)) return 'Vergleiche die Summen für NH₄⁺ und SO₄²⁻. Wo findest du das jeweilige Ergebnis schon an der Formel?';
+      return 'Setze gedanklich OH⁻ und SO₄²⁻ ein. Gilt dein Satz für beide Beträge und bezieht er sich eindeutig auf das ganze Ion?';
+    case '5a':
+      if (!has(/fluor|\bf\b|mgf2|\bhf\b/) || !minusOne)
+        return 'Sieh dir das Fluor in HF und in MgF₂ an. Kannst du außer dem Vorzeichen auch einen festen Wert pro F-Atom angeben?';
+      if (!has(/metall|magnesium|natrium|\b(?:mg|na)\b/) || !has(/positiv|plus|\+/))
+        return 'Vergleiche Na in NaCl mit Mg in MgF₂. Was ist bei den beiden Metallen gleich, obwohl die Zahlen verschieden sind?';
+      return 'Prüfe die Reichweite deiner Regel an F₂ und MgF₂. An welcher Stelle unterscheidest du den elementaren Stoff von der Verbindung?';
+    case '5b':
+      if (!qualified && claims(absolute, /(?:\+|plus\s*)(?:1|i|eins)\b/))
+        return 'Prüfe die Aussage an CaH₂. Wie groß wäre die Summe mit Ca bei +II und zweimal deinem H-Wert? Passt das zur neutralen Formel?';
+      if (!has(/hydrid|metall|lih|cah2/) || !minusOne)
+        return 'Schau auf LiH. Was ergibt sich für H, wenn du zuerst den Beitrag von Li berücksichtigst? Prüfe daran deine Formulierung.';
+      if (!plusOne) return 'Vergleiche jetzt H in HCl mit H in LiH. Wie würdest du den üblichen Fall von der Ausnahme unterscheiden?';
+      return 'Prüfe den Sonderfall an CaH₂. Kann man deinem Satz entnehmen, welche Zahl für jedes einzelne der beiden H-Atome gilt?';
+    case '5c':
+      if (!qualified && claims(absolute, /(?:-|minus\s*)(?:2|ii|zwei)\b/))
+        return 'Rechne mit deinem O-Wert die Bilanz von H₂O₂ durch. Welche Summe erhältst du für zwei H und zwei O? Vergleiche sie mit der Ladung des Moleküls.';
+      if (!has(/fluor|\bf\b|of2/))
+        return 'Nimm OF₂ dazu. Welche frühere Regel kannst du auf F anwenden, bevor du den Sauerstoff betrachtest?';
+      if (!has(/peroxid|h2o2/))
+        return 'Sieh dir auch H₂O₂ an. Nach der Zuordnung für H bleibt ein Beitrag für zwei gleichwertige O-Atome. Welcher Anteil gehört einem O?';
+      if (!minusTwo) return 'Vergleiche die beiden Sonderfälle mit Wasser und CO₂. Welchen häufigen Wert sollte man deiner Regel ebenfalls entnehmen können?';
+      return 'Stelle OF₂ und H₂O₂ nebeneinander. Lässt sich aus deinem Satz erklären, warum du in den beiden Fällen mit verschiedenen Partneratomen beginnst?';
+    case '5d':
+      if (!has(/bromat|bro3|sauerstoff|elektronegativ|vorrang|ausnahm/))
+        return 'Wende deinen Satz auf das Bromat-Ion an. Passen die drei O-Beiträge, dein Wert für Br und die Ladung des Ions zusammen?';
+      if (!minusOne) return 'Vergleiche Cl in HCl, Br in HBr und I in HI. Welchen gemeinsamen Zahlenwert möchtest du als Ausgangspunkt festhalten?';
+      return 'Markiere in BrO₃⁻ gedanklich die Ladung des ganzen Ions. Wie unterscheidest du sie in deiner Erklärung von der Oxidationszahl des Br-Atoms?';
+    default:
+      return 'Lies deine Formulierung mit zwei verschiedenen Beispielen durch. Welche Stelle könntest du noch genauer fassen?';
+  }
+}
+
+const introRule = {
+  id:'en', title:'Bindungselektronen',
+  compare:'Wie ordnest du ein Bindungselektronenpaar bei gleicher und bei unterschiedlicher Elektronegativität zu?',
+  hint:'Stell HCl und H₂ gegenüber. Bei welchem Molekül gibt es einen Grund, beide Elektronen demselben Atom zuzurechnen?',
+  rule:'Bei unterschiedlicher Elektronegativität werden beide Bindungselektronen formal dem elektronegativeren Atom zugeordnet. Bei gleicher Elektronegativität erhält jedes Atom eines der beiden Elektronen. Die Valenzelektronenzahl des neutralen Atoms minus die Zahl der zugeordneten Elektronen ergibt die Oxidationszahl.'
+};
+const stations = [introRule, ...cards];
+function hasDraft(text) {
+  // Allow short chemical notation as well as sentences. The feedback remains formative.
+  const value = text.trim().normalize('NFKC');
+  if (!/\p{L}/u.test(value)) return false;
+  const phrase = value.toLocaleLowerCase('de-DE').replace(/[.,!?…]/g,'').replace(/\s+/g,' ').trim();
+  if (/^(?:keine (?:ahnung|idee)|(?:ich )?(?:weiß|weiss) (?:es |das )?(?:noch )?nicht|ich habe (?:noch )?keine (?:ahnung|idee))$/.test(phrase)) return false;
+  const words = value.toLowerCase().match(/[\p{L}\d]+/gu) || [];
+  return new Set(words).size >= 2 && (value.length >= 6 || /[=Σ∑+−-]/u.test(value));
+}
+function entryFor(id) {
+  return entries[id] || (entries[id] = {text:'', reviewText:'', reviewed:false, compared:false});
+}
+function freshReview(station) {
+  const record = entryFor(station.id);
+  return record.reviewed && hasDraft(record.text) && record.reviewText === record.text &&
+    (station.id !== 'en' || introExplored());
+}
+function complete(station) {return freshReview(station) && entryFor(station.id).compared;}
+function introExplored() {return [0,1].every(i => bond.tried?.[i] === true);}
+function missingMolecules() {
+  return ['HCl','H₂'].filter((_,i) => !bond.tried?.[i]).join(' und ');
+}
+function showBookGlasbert() {
+  const guide = topGlasbert();
+  guide.onTip = () => guide.say('Glasberts Tipp', 'Prüfe dein eigenes Beispiel an der Fachregel. Kannst du die Oxidationszahl jedes Atoms begründen?');
+  guide.say('Glasbert', 'Alle neun Regeln sind abgeglichen. Welche Beispiele wählst du für dein Heft?');
+}
+function mountEditor(station, updateModel) {
+  const entry = entryFor(station.id);
+  const box = element('section','','ruleEditor');
+  const field = element('textarea');
+  field.id = 'ruleText'; field.rows = 2; field.value = entry.text;
+  field.placeholder = 'Formuliere deine Regel in eigenen Worten.';
+  const label = element('label','Meine Regel'); label.htmlFor = field.id;
+  const prompt = element('p',station.compare,'direction'); prompt.id = 'rulePrompt';
+  field.setAttribute('aria-describedby', 'rulePrompt');
+  const btns = element('div','','editorActions');
+  const feedback = element('button','Rückmeldung holen','feedbackBtn');
+  feedback.id = 'askFeedback'; feedback.type = 'button';
+  const compare = element('button','Mit der Fachregel vergleichen');
+  compare.id = 'compareRule'; compare.type = 'button';
+  btns.append(feedback,compare);
+  const stageNote = element('p','','compareState'); stageNote.id = 'editorStatus';
+  feedback.setAttribute('aria-describedby','editorStatus');
+  const guide = topGlasbert();
+  guide.onTip = () => {
+    if (!feedback.disabled && !freshReview(station)) feedback.click();
+    else guide.say('Glasberts Denkanstoß',station.hint);
+  };
+  const referenceSlot = element('div');
+  const openBook = element('button','Mein Regelheft öffnen','action returnBook');
+  openBook.type = 'button'; openBook.addEventListener('click', () => go(last));
+  const comparisonColumn = element('div','','ruleCompareColumn');
+  comparisonColumn.append(referenceSlot,openBook);
+  box.append(prompt,label,field,btns,stageNote,comparisonColumn);
+  content.append(box);
+  function update() {
+    if (updateModel) updateModel();
+    const enough = hasDraft(entry.text);
+    const evidenceReady = station.id !== 'en' || introExplored();
+    const reviewed = freshReview(station);
+    const seen = complete(station);
+    feedback.disabled = !(enough && evidenceReady);
+    compare.disabled = !reviewed || seen;
+    compare.textContent = seen ? 'Fachregel zum Vergleich geöffnet' : 'Mit der Fachregel vergleichen';
+    openBook.hidden = !allFinished();
+    let status;
+    if (!evidenceReady) status = 'Ordne zuerst das Bindungspaar bei ' + missingMolecules() + ' selbst zu.';
+    else if (!enough) status = 'Tippe zuerst deine eigene Regel ein.';
+    else if (!reviewed) status = 'Hol dir eine Rückmeldung zu deiner aktuellen Fassung.';
+    else if (!seen) status = 'Lies Glasberts Rückmeldung. Du kannst deine Regel überarbeiten oder jetzt vergleichen.';
+    else status = 'Abgeglichen. Du kannst deine Formulierung weiterhin überarbeiten.';
+    stageNote.textContent = status;
+    if (seen && !referenceSlot.firstChild) {
+      const panel = element('section');
+      panel.id = 'ruleReference';
+      panel.append(element('h3','Fachregel zum Vergleich'), element('p',station.rule));
+      referenceSlot.append(panel);
+    } else if (!seen && referenceSlot.firstChild) referenceSlot.replaceChildren();
+  }
+  function presentFeedback() {
+    if (entry.reviewText) guide.say(freshReview(station) ? 'Glasbert zu deiner Regel' : 'Glasbert zu deiner vorherigen Fassung', ruleTip(station.id,entry.reviewText));
+    else if (station.id === 'en') guide.say('Glasbert', 'Hallo, ich bin Glasbert! Tipp mich an, wenn du einen Denkanstoß brauchst.');
+    else guide.say('Glasbert','Du suchst einen Ansatz? Tipp mich an.');
+  }
+  field.addEventListener('input', () => {
+    if (entry.text === field.value) return;
+    const hadFeedback = entry.reviewed;
+    entry.text = field.value; entry.reviewed = false; entry.compared = false;
+    if (hadFeedback) presentFeedback();
+    save(); update(); syncProgress();
+  });
+  feedback.addEventListener('click', () => {
+    if (feedback.disabled) return;
+    entry.reviewText = entry.text; entry.reviewed = true;
+    presentFeedback(); save(); update();
+  });
+  compare.addEventListener('click', () => {
+    if (!freshReview(station)) return;
+    entry.compared = true;
+    save(); update(); syncProgress();
+    const reference = referenceSlot.firstElementChild;
+    if (reference) {
+      const label = reference.firstElementChild; label.tabIndex = -1; label.focus({preventScroll:true});
+      if (label.getBoundingClientRect().top > window.innerHeight - 65) reference.scrollIntoView({block:'nearest'});
+    }
+  });
+  presentFeedback(); update();
+  return update;
+}
+
+const get = id => document.getElementById(id);
+const rail = get('rail');
+const nav = get('navigation');
+const content = get('content');
+const heading = get('heading');
+const modeTabs = get('modeTabs');
+const evidenceTab = get('evidenceTab');
+const ruleTab = get('ruleTab');
+const labels = [...stations.map(station => station.title), 'Mein Regelheft'];
+const last = stations.length;
+const storageKey = 'chemie.ntg10.oxidationszahlen.lernweg2';
+let step = 0;
+let panel = 'evidence';
+let bond = {};
+const entries = Object.create(null);
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved && Number.isInteger(saved.step) && saved.step >= 0 && saved.step <= last) step = saved.step;
+  if (saved?.panel === 'rule') panel = 'rule';
+  if (saved && saved.bond && typeof saved.bond === 'object' && !Array.isArray(saved.bond)) bond = saved.bond;
+  for (const {id} of stations) {
+    const old = saved?.entries?.[id];
+    if (old && typeof old.text === 'string') {
+      entries[id] = {text:old.text,reviewText:typeof old.reviewText === 'string' ? old.reviewText : '',
+        reviewed:old.reviewed === true,compared:old.compared === true};
+    }
+  }
+} catch {}
+bond.tried = [0,1].map(i => bond.tried?.[i] === true || [0,1,2].includes(bond.pairChoices?.[i]));
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({step, panel, bond, entries}));
+    return true;
+  } catch {
+    return false;
+  }
+}
+function allFinished() {return stations.every(complete);}
+function firstOpen() {return stations.findIndex(station => !complete(station));}
+if (step === last && !allFinished()) step = firstOpen();
+function element(tag, value, cls) {
+  const el = document.createElement(tag);
+  if (value) el.textContent = value;
+  if (cls) el.className = cls;
+  return el;
+}
+function disclosure(title, body) {
+  const field = element('details', '', 'fold');
+  field.append(element('summary', title), element('p', body));
+  return field;
+}
+function paperBox(text, guide) {
+  const box = element('section', '', 'paperBox');
+  box.append(element('h3', 'In dein Regelheft'), element('p', text));
+  if (guide) box.append(element('p', guide));
+  return box;
+}
+function renderCard(card) {
+  content.append(element('p', card.question, 'lead'));
+  const group = element('div', '', 'specimens');
+  const wideDetail = element('p','','wideDetail');
+  wideDetail.id = 'sampleExplanation';
+  wideDetail.setAttribute('aria-live','polite');
+  wideDetail.hidden = true;
+  function showExplanation(sample) {
+    wideDetail.hidden = !sample;
+    if (sample) wideDetail.textContent = sample.formula + ' · ' + sample.detail;
+  }
+  card.examples.forEach(sample => {
+    const box = element('section', '', 'specimen');
+    const label = element('h3', '', 'sampleHead');
+    label.append(element('span', sample.formula, 'formula'), element('span', sample.name, 'chemname'));
+    const evidence = element('div', '', 'evidence');
+    const lines = element('ul');
+    sample.lines.forEach(line => lines.append(element('li', line)));
+    const detail = disclosure(['3','4'].includes(card.id) ? 'Bilanz ansehen' : 'Genauer hinsehen',sample.detail);
+    detail.setAttribute('name','sampleDetails');
+    const summary = detail.querySelector('summary');
+    summary.addEventListener('click',() => showExplanation(detail.open ? null : sample));
+    detail.addEventListener('toggle',() => {
+      if (detail.open) showExplanation(sample);
+      else if (!group.querySelector('details[open]')) showExplanation(null);
+    });
+    evidence.append(lines,detail);
+    box.append(label,evidence);
+    group.append(box);
+  });
+  content.append(group,wideDetail);
+  mountEditor(card);
+}
+function renderEnd() {
+  if (!allFinished()) return;
+  showBookGlasbert();
+  content.append(paperBox('Übertrage jede Regel in deine Unterlagen und ergänze ein selbst gewähltes Beispiel mit eingetragenen Oxidationszahlen.', 'Die anschließenden Übungen bearbeitest du in deinem Heft.'));
+  const paging = element('div','','bookPaging');
+  const label = element('label','Eintrag');
+  label.htmlFor = 'bookSelect';
+  const select = element('select');
+  select.id = label.htmlFor;
+  const previous = element('button','‹');
+  const following = element('button','›');
+  previous.type = following.type = 'button';
+  previous.setAttribute('aria-label','Vorheriger Hefteintrag');
+  following.setAttribute('aria-label','Nächster Hefteintrag');
+  paging.append(label,select,previous,following);
+  content.append(paging);
+  const articles = stations.map((station,index) => {
+    const title = (index === 0 ? 'Einstieg' : 'Regel ' + station.id) + ' · ' + station.title;
+    const option = element('option',title);
+    select.append(option);
+    const item = element('section','','bookEntry');
+    item.append(element('h3',title),element('p',entryFor(station.id).text,'ownText'),
+      disclosure('Fachregel zum Vergleich',station.rule));
+    content.append(item);
+    return item;
+  });
+  function turnPage(index) {
+    select.selectedIndex = index;
+    articles.forEach((item,i) => { item.hidden = index !== i; });
+    previous.disabled = index === 0;
+    following.disabled = index === stations.length - 1;
+  }
+  select.addEventListener('change',() => turnPage(select.selectedIndex));
+  previous.addEventListener('click',() => turnPage(select.selectedIndex - 1));
+  following.addEventListener('click',() => turnPage(select.selectedIndex + 1));
+  turnPage(0);
+}
+function displayPanel(name) {
+  if (step === last) return;
+  panel = name;
+  const exploring = name === 'evidence';
+  get('paneEvidence').hidden = !exploring;
+  get('paneRule').hidden = exploring;
+  evidenceTab.setAttribute('aria-selected',String(exploring));
+  ruleTab.setAttribute('aria-selected',String(!exploring));
+  evidenceTab.tabIndex = exploring ? 0 : -1;
+  ruleTab.tabIndex = exploring ? -1 : 0;
+  syncProgress();
+}
+function makePanels() {
+  const editor = content.querySelector('.ruleEditor');
+  const evidence = element('div');
+  evidence.id = 'paneEvidence';
+  evidence.setAttribute('role','tabpanel');
+  evidence.setAttribute('aria-labelledby',evidenceTab.id);
+  const rule = element('div');
+  rule.id = 'paneRule';
+  rule.setAttribute('role','tabpanel');
+  rule.setAttribute('aria-labelledby',ruleTab.id);
+  rule.append(editor);
+  evidence.append(...content.childNodes);
+  content.append(evidence,rule);
+  displayPanel(panel);
+}
+function syncProgress() {
+  const finished = stations.filter(complete).length;
+  const ready = finished === last;
+  const status = ready ? 'Regelheft freigeschaltet' : 'Regelheft gesperrt';
+  const progress = finished + ' von ' + last + ' abgeglichen';
+  const progressNode = get('bookProgress');
+  if (progressNode.textContent !== progress) progressNode.textContent = progress;
+  nav.querySelectorAll('button').forEach((btn,i) => {
+    if (i === last) {
+      btn.disabled = !ready;
+      btn.title = ready ? 'Alle Regeln ansehen' : 'Öffnet sich nach dem Abgleich aller neun eigenen Formulierungen.';
+      btn.setAttribute('aria-label',status + '. ' + progress);
+      btn.querySelector('.navCode').textContent = ready ? '✓' : '▤';
+    } else {
+      const checked = complete(stations[i]);
+      const name = i ? 'Regel ' + stations[i].id + ' · ' + labels[i] : labels[0];
+      btn.setAttribute('aria-label',name + (checked ? ' · abgeglichen' : ''));
+      btn.querySelector('.doneTick').hidden = !checked;
+    }
+  });
+  const next = get('next');
+  next.hidden = step === last;
+  next.disabled = false;
+  if (step < last && panel === 'evidence') next.textContent = 'Regel formulieren';
+  else if (step < last - 1) next.textContent = 'Weiter zu Regel ' + cards[step].id;
+  else if (step === last - 1) {
+    const first = firstOpen();
+    next.textContent = ready || first === step ? 'Regelheft öffnen' : 'Zur ersten offenen Station';
+    next.disabled = !ready && first === step;
+  }
+}
+function show(focus = false) {
+  nav.querySelectorAll('button').forEach((btn, index) => {
+    if (index === step) btn.setAttribute('aria-current','step');
+    else btn.removeAttribute('aria-current');
+  });
+  const card = step > 0 && step < last ? cards[step - 1] : null;
+  get('kicker').textContent = card ? 'Regel ' + card.id + ' · ' + (card.id.startsWith('5') ? 'Vorrang in Verbindungen' : 'Vom Teilchen zur Regel') : (step === 0 ? 'Einstieg · Mit Valenzstrichformeln' : 'Abschluss');
+  heading.textContent = card ? card.title : (step === 0 ? 'Wem gehört das Elektronenpaar?' : 'Dein Regelheft');
+  modeTabs.hidden = step === last;
+  const footNav = get('stationActions');
+  if (step === last) rail.before(footNav);
+  else modeTabs.after(footNav);
+  evidenceTab.textContent = step === 0 ? 'Elektronen zuordnen' : 'Beispiele untersuchen';
+  content.replaceChildren();
+  if (step === 0) {
+    const host = element('div');
+    content.append(host);
+    let updateEditor = () => {};
+    const updateBond = mountBond(host, bond, () => { save(); updateEditor(); }, () => complete(introRule), save);
+    updateEditor = mountEditor(introRule, updateBond);
+  } else if (card) renderCard(card);
+  else renderEnd();
+  if (step < last) makePanels();
+  get('back').hidden = step === 0;
+  syncProgress();
+  if (focus) {
+    heading.focus({preventScroll:true});
+    const pos = heading.getBoundingClientRect();
+    if (pos.top < 5 || pos.top >= window.innerHeight * .6) heading.scrollIntoView({block:'start'});
+  }
+}
+function go(index) {
+  if (!Number.isInteger(index) || index < 0 || index > last || (index === last && !allFinished())) return;
+  step = index;
+  panel = 'evidence';
+  save();
+  rail.open = false;
+  show(true);
+}
+labels.forEach((label,index) => {
+  const group = {1:'Ohne Valenzstrichformel',5:'Vorrang in Verbindungen'}[index];
+  if (group) nav.append(element('p',group,'navGroup'));
+  const btn = element('button', '', 'navStep');
+  btn.type = 'button';
+  let code = index === 0 ? 'e⁻' : index === last ? '✓' : cards[index - 1].id;
+  const badge = element('span',code,'navCode');
+  badge.setAttribute('aria-hidden','true');
+  btn.append(badge, document.createTextNode(label));
+  if (index < last) {
+    const tick = element('span','✓','doneTick'); tick.setAttribute('aria-hidden','true');
+    btn.append(tick);
+  }
+  btn.addEventListener('click', () => go(index));
+  nav.append(btn);
+});
+get('back').addEventListener('click', () => go(step - 1));
+get('next').addEventListener('click', () => {
+  if (step < last && panel === 'evidence') {
+    choosePanel(ruleTab);
+    ruleTab.focus({preventScroll:true});
+  } else go(step === last - 1 && !allFinished() ? firstOpen() : step + 1);
+});
+function choosePanel(tab) {
+  displayPanel(tab === evidenceTab ? 'evidence' : 'rule');
+  save();
+}
+for (const tab of [evidenceTab,ruleTab]) {
+  tab.addEventListener('click',() => choosePanel(tab));
+  tab.addEventListener('keydown',event => {
+    let next;
+    if (event.key === 'Home') next = evidenceTab;
+    else if (event.key === 'End') next = ruleTab;
+    else if (['ArrowLeft','ArrowRight'].includes(event.key)) next = tab === ruleTab ? evidenceTab : ruleTab;
+    else return;
+    event.preventDefault();
+    choosePanel(next);
+    next.focus();
+  });
+}
+document.addEventListener('pointerdown',event => {
+  if (rail.open && !rail.contains(event.target)) rail.open = false;
+});
+document.addEventListener('keydown',event => {
+  if (event.key === 'Escape' && rail.open) {
+    rail.open = false;
+    rail.querySelector('summary').focus();
+  }
+});
+const mascotCss = document.createElement('style'); mascotCss.textContent = glasbertStyles; document.head.append(mascotCss);
+const entryUrl = new URL(location.href);
+if (entryUrl.searchParams.get('beispiel') === 'wasser') {
+  step = 0;
+  panel = 'evidence';
+  bond.sample = 2;
+  save();
+  entryUrl.searchParams.delete('beispiel');
+  try { history.replaceState(history.state, '', entryUrl.href); } catch {}
+}
+show();
+
+</script>
+</body>
+</html>
